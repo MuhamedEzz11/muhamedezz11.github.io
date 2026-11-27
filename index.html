@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="format-detection" content="telephone=no">
 <title>Mohamed Ezz</title>
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -87,25 +88,25 @@
     width: 100%;
     min-height: 72px;
     padding: 0;
-    border-radius: 18px;
-    background: rgba(255,255,255,.055);
-    border: 1px solid rgba(255,255,255,.14);
-    box-shadow: 0 8px 24px rgba(0,0,0,.55), inset 0 1px 0 rgba(255,255,255,.09);
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
+    background: transparent;
+    border: 0;
+    box-shadow: none;
     color: #fff;
     cursor: pointer;
     text-decoration: none;
     transition: transform .15s ease;
   }
   .tile:active { transform: scale(.93); }
-  .tile[aria-pressed="true"] { border-color: rgba(255,255,255,.4); background: rgba(255,255,255,.1); }
-  .tile:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+  .tile:focus-visible { outline: 2px solid #fff; outline-offset: 2px; border-radius: 12px; }
+  @keyframes links-pulse {
+    0%, 100% { filter: drop-shadow(0 0 4px rgba(255,255,255,.55)) drop-shadow(0 0 10px rgba(255,255,255,.28)); }
+    50% { filter: drop-shadow(0 0 9px rgba(255,255,255,.95)) drop-shadow(0 0 22px rgba(255,255,255,.55)); }
+  }
   .tile svg {
-    width: 40px;
-    height: 40px;
+    width: 44px;
+    height: 44px;
     fill: #fff;
-    filter: drop-shadow(0 0 7px rgba(255,255,255,.75)) drop-shadow(0 0 16px rgba(255,255,255,.3));
+    animation: links-pulse 2.8s ease-in-out infinite;
   }
   .reveal {
     color: #fff;
@@ -153,7 +154,7 @@
       </div>
       <div class="links-channel">
         <button type="button" class="tile" aria-label="PUBG Mobile" aria-pressed="false" data-reveal="pubg-id"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12v2.2c0 1.1.6 2.1 1.5 2.7l2.1 1.4V21c0 .55.45 1 1 1h10.8c.55 0 1-.45 1-1v-2.7l2.1-1.4c.9-.6 1.5-1.6 1.5-2.7V12c0-5.52-4.48-10-10-10zm-7 9.5a7 7 0 0 1 14 0v.5H5v-.5zm1 2.5h12v1.2l-2.2 1.5H8.2L6 15.2V14zm3 4h6v2H9z"/></svg></button>
-        <span class="reveal" id="pubg-id">5799877699</span>
+        <span class="reveal" id="pubg-id"><bdi>5799877699</bdi></span>
       </div>
     </div>
     <div class="closing">صلي علي النبي ❤️</div>
